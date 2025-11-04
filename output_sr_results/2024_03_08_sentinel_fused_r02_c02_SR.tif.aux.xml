@@ -1,0 +1,62 @@
+<PAMDataset>
+  <PAMRasterBand band="1">
+    <Histograms>
+      <HistItem>
+        <HistMin>-0.4939759036144578</HistMin>
+        <HistMax>82.49397590361446</HistMax>
+        <BucketCount>83</BucketCount>
+        <IncludeOutOfRange>0</IncludeOutOfRange>
+        <Approximate>1</Approximate>
+        <HistCounts>4701705|1139|3|7|0|10|32|3163|0|15|1191|1196|19|2267|3495|20|13|12|256|1|5|9|5|1187|1132|9|253|8|17|18|506|6|0|3|420|12|3|1|6|3|0|0|0|1|9|420|0|0|0|0|0|0|0|0|0|0|0|0|6|0|0|1|0|0|0|0|0|0|5|0|0|0|0|0|0|0|0|0|0|0|0|0|3</HistCounts>
+      </HistItem>
+    </Histograms>
+    <Metadata>
+      <MDI key="STATISTICS_APPROXIMATE">YES</MDI>
+      <MDI key="STATISTICS_MINIMUM">0</MDI>
+      <MDI key="STATISTICS_MAXIMUM">82</MDI>
+      <MDI key="STATISTICS_MEAN">0.052259657118056</MDI>
+      <MDI key="STATISTICS_STDDEV">1.0288342459377</MDI>
+      <MDI key="STATISTICS_VALID_PERCENT">100</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="2">
+    <Histograms>
+      <HistItem>
+        <HistMin>-0.4924242424242424</HistMin>
+        <HistMax>65.49242424242425</HistMax>
+        <BucketCount>66</BucketCount>
+        <IncludeOutOfRange>0</IncludeOutOfRange>
+        <Approximate>1</Approximate>
+        <HistCounts>4698395|21|8|22|19|516|15|1192|2622|2263|17|1197|2271|1163|1156|1206|1195|1139|12|1560|17|1196|28|20|9|426|425|3|6|0|0|3|425|11|3|3|0|1|3|0|0|0|0|0|5|3|0|0|0|0|5|3|0|0|0|0|3|0|0|0|0|0|0|0|0|5</HistCounts>
+      </HistItem>
+    </Histograms>
+    <Metadata>
+      <MDI key="STATISTICS_APPROXIMATE">YES</MDI>
+      <MDI key="STATISTICS_MINIMUM">0</MDI>
+      <MDI key="STATISTICS_MAXIMUM">65</MDI>
+      <MDI key="STATISTICS_MEAN">0.05832650926378</MDI>
+      <MDI key="STATISTICS_STDDEV">0.96906020542695</MDI>
+      <MDI key="STATISTICS_VALID_PERCENT">100</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="3">
+    <Histograms>
+      <HistItem>
+        <HistMin>-0.4943181818181818</HistMin>
+        <HistMax>87.49431818181819</HistMax>
+        <BucketCount>88</BucketCount>
+        <IncludeOutOfRange>0</IncludeOutOfRange>
+        <Approximate>1</Approximate>
+        <HistCounts>4709559|4|1143|26|5|1982|1146|10|1145|16|1191|6|9|14|2266|9|6|2|5|0|9|0|5|0|5|5|0|5|0|0|0|0|0|1|0|0|1|0|0|0|0|0|0|1|0|0|5|5|0|0|0|0|0|0|3|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|3</HistCounts>
+      </HistItem>
+    </Histograms>
+    <Metadata>
+      <MDI key="STATISTICS_APPROXIMATE">YES</MDI>
+      <MDI key="STATISTICS_MINIMUM">0</MDI>
+      <MDI key="STATISTICS_MAXIMUM">87</MDI>
+      <MDI key="STATISTICS_MEAN">0.0158019595676</MDI>
+      <MDI key="STATISTICS_STDDEV">0.41583952081514</MDI>
+      <MDI key="STATISTICS_VALID_PERCENT">100</MDI>
+    </Metadata>
+  </PAMRasterBand>
+</PAMDataset>
